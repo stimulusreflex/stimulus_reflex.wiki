@@ -1,6 +1,15 @@
 # VSCode
 
-These are the settings we recommend you configure in VSCode. Make sure to put these in a workspace specific settings file incase any of these options override what you have in your global settings. 
+These are our recommendations for configuring VSCode. 
+
+## Extensions
+
+* [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+## Settings 
+
+Make sure to put these in a workspace specific settings file in case any of these options are different than what you have in your global settings. 
 
 If you do not have a workspace specific settings file yet:
 
