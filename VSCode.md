@@ -5,7 +5,7 @@ These are our recommendations for configuring VSCode.
 ## Extensions
 
 * [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)
-* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* [Prettier-Standard](https://marketplace.visualstudio.com/items?itemName=numso.prettier-standard-vscode)
 
 ## Settings 
 
@@ -27,8 +27,8 @@ Open this file and add the following:
   // Javascript specific settings
   "[javascript]": {
     "editor.formatOnSave": true,
-    // https://github.com/prettier/prettier-vscode
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    // https://github.com/numso/prettier-standard-vscode
+    "editor.defaultFormatter": "numso.prettier-standard-vscode"
   },
   // Ruby specific settings
   "[ruby]": {
@@ -44,8 +44,6 @@ Open this file and add the following:
   //run non-lint commands with bundle exec
   "ruby.useBundler": true,
   "ruby.lint": {
-    // disable rubocop
-    "rubocop": false,
     // enable standard via bundler
     "standard": {
       "useBundler": true
